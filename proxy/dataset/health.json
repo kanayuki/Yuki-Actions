@@ -244859,13 +244859,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 687.1,
+    "latency_ms": 695.3,
     "latency_history": [
-      0.1,
       1120.2,
       539.4,
       687.0,
-      687.1
+      687.1,
+      695.3
     ],
     "first_seen": "2026-09-08T02:47:44+00:00",
     "dormant": false,
@@ -248242,13 +248242,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 371.2,
+    "latency_ms": 310.7,
     "latency_history": [
-      0.1,
       320.7,
       552.8,
       318.5,
-      371.2
+      371.2,
+      310.7
     ],
     "first_seen": "2026-09-11T13:12:05+00:00",
     "dormant": false,
@@ -252883,13 +252883,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 774.1,
+    "latency_ms": 790.1,
     "latency_history": [
-      0.1,
       712.3,
       630.6,
       1019.7,
-      774.1
+      774.1,
+      790.1
     ],
     "first_seen": "2026-09-16T16:02:46+00:00",
     "dormant": false,
@@ -255957,13 +255957,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 545.3,
+    "latency_ms": 659.5,
     "latency_history": [
-      0.2,
       654.5,
       574.8,
       615.3,
-      545.3
+      545.3,
+      659.5
     ],
     "first_seen": "2026-09-20T20:13:33+00:00",
     "dormant": false,
@@ -258081,13 +258081,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 554.9,
+    "latency_ms": 642.4,
     "latency_history": [
-      0.2,
       630.9,
       534.1,
       624.6,
-      554.9
+      554.9,
+      642.4
     ],
     "first_seen": "2026-09-22T03:01:28+00:00",
     "dormant": false,
@@ -266076,13 +266076,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 558.3,
+    "latency_ms": 660.7,
     "latency_history": [
-      0.2,
       638.9,
       576.9,
       622.6,
-      558.3
+      558.3,
+      660.7
     ],
     "first_seen": "2026-09-30T00:02:46+00:00",
     "dormant": false,
@@ -273058,13 +273058,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 427.6,
+    "latency_ms": 490.8,
     "latency_history": [
-      0.1,
       491.4,
       825.3,
       1982.8,
-      427.6
+      427.6,
+      490.8
     ],
     "first_seen": "2026-10-08T09:52:22+00:00",
     "dormant": false,
@@ -294099,12 +294099,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 3189.1,
+    "latency_ms": 2829.3,
     "latency_history": [
       0.2,
       613.0,
       1589.4,
-      3189.1
+      3189.1,
+      2829.3
     ],
     "first_seen": "2026-11-25T03:55:53+00:00",
     "dormant": false,
@@ -294478,13 +294479,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T01:00:18+00:00",
     "last_ok": "2026-11-28T01:00:18+00:00",
-    "latency_ms": 382.0,
+    "latency_ms": 462.4,
     "latency_history": [
-      0.2,
       297.6,
       540.2,
       338.4,
-      382.0
+      382.0,
+      462.4
     ],
     "first_seen": "2026-11-26T20:51:45+00:00",
     "dormant": false,
@@ -295124,6 +295125,91 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-11-29T01:50:02+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "d32a3014cf37f58885a1a73a6cfe3f898bcf2717b2d6d9ee5410c60d9ec94a87": {
+    "link": "hysteria2://fanvpn.net@fanvpn.634570.xyz:34567?sni=fanvpn.634570.xyz&insecure=1#US%20-%20zhuhai.uk%2007",
+    "protocol": "hysteria2",
+    "host": "fanvpn.634570.xyz",
+    "port": 34567,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-29T11:25:27+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "cfb645b097a259b3440129bf0b73d91949f670b0b7bcea5fd340af7e5b07059c": {
+    "link": "vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@xray-dmr3b3hy-calm-maple-7.cloady.io:443?type=ws&security=tls&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&path=%2F0175469f14317d82#IN%20-%20zhuhai.uk%2002",
+    "protocol": "vless",
+    "host": "xray-dmr3b3hy-calm-maple-7.cloady.io",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-29T11:25:27+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "3911aefce633712de04cb7ce9e6d612c5a9ffeebe94df3fe88d07558ed1423df": {
+    "link": "vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@leviko-ru0640.shopingggg.ir:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&alpn=h2&sni=vps3.nemnogogo.com&fp=firefox#RU%20-%20zhuhai.uk%2002",
+    "protocol": "vless",
+    "host": "leviko-ru0640.shopingggg.ir",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-29T11:25:27+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "50c46f5a41a1a1de56fa4c4bb724f9357c5ec7dd04d18c40442ee7c725053a4b": {
+    "link": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.12:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v2-6b09ce88.vmagnum.win&type=tcp&headerType=none&path=%2F#%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM",
+    "protocol": "vless",
+    "host": "196.240.125.12",
+    "port": 8443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-29T11:25:27+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "d971333aa9356d06c9991c968d5233cec8f56064035c6a47278f0ec33d591e37": {
+    "link": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?sni=usr-6b09ce88-api-v3.alcors.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM",
+    "protocol": "vless",
+    "host": "196.198.111.166",
+    "port": 8443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-29T11:25:27+00:00",
     "dormant": false,
     "dormant_since": ""
   }
