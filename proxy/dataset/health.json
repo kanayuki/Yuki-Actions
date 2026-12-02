@@ -244992,13 +244992,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 694.9,
+    "latency_ms": 852.2,
     "latency_history": [
-      980.9,
       660.1,
       0.1,
       711.0,
-      694.9
+      694.9,
+      852.2
     ],
     "first_seen": "2026-09-08T02:47:44+00:00",
     "dormant": false,
@@ -248377,13 +248377,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 324.5,
+    "latency_ms": 389.8,
     "latency_history": [
-      522.9,
       437.5,
       0.1,
       389.1,
-      324.5
+      324.5,
+      389.8
     ],
     "first_seen": "2026-09-11T13:12:05+00:00",
     "dormant": false,
@@ -253019,13 +253019,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 782.9,
+    "latency_ms": 673.6,
     "latency_history": [
-      924.7,
       641.1,
       0.1,
       632.9,
-      782.9
+      782.9,
+      673.6
     ],
     "first_seen": "2026-09-16T16:02:46+00:00",
     "dormant": false,
@@ -256095,13 +256095,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 737.6,
+    "latency_ms": 568.5,
     "latency_history": [
-      610.3,
       526.5,
       0.1,
       548.6,
-      737.6
+      737.6,
+      568.5
     ],
     "first_seen": "2026-09-20T20:13:33+00:00",
     "dormant": false,
@@ -258219,13 +258219,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 687.8,
+    "latency_ms": 558.9,
     "latency_history": [
-      644.2,
       537.6,
       0.2,
       555.3,
-      687.8
+      687.8,
+      558.9
     ],
     "first_seen": "2026-09-22T03:01:28+00:00",
     "dormant": false,
@@ -266223,13 +266223,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 738.2,
+    "latency_ms": 542.1,
     "latency_history": [
-      649.0,
       531.8,
       0.1,
       552.4,
-      738.2
+      738.2,
+      542.1
     ],
     "first_seen": "2026-09-30T00:02:46+00:00",
     "dormant": false,
@@ -294324,13 +294324,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 1032.0,
+    "latency_ms": 7178.6,
     "latency_history": [
-      1425.6,
       651.2,
       0.3,
       2230.8,
-      1032.0
+      1032.0,
+      7178.6
     ],
     "first_seen": "2026-11-25T03:55:53+00:00",
     "dormant": false,
@@ -294719,13 +294719,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 275.0,
+    "latency_ms": 392.6,
     "latency_history": [
-      350.3,
       410.8,
       0.1,
       394.1,
-      275.0
+      275.0,
+      392.6
     ],
     "first_seen": "2026-11-26T20:51:45+00:00",
     "dormant": false,
@@ -295798,6 +295798,23 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-01T05:26:25+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "7934a14d984755f316a4b12a5674c50b959cd059f81de13e96b19db71db95192": {
+    "link": "vmess://eyJ2IjoiMiIsInBzIjoiVVMgLSB6aHVoYWkudWsgMDMiLCJhZGQiOiI0NS43OC43Ny4xMDgiLCJwb3J0Ijo0NDMsImlkIjoiNmIzZWNhNmItZTlkOS00ZmUzLTg0M2EtYzM5YTZmNjNhMDg3IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6Im5vbmUiLCJzbmkiOiIifQ==",
+    "protocol": "vmess",
+    "host": "45.78.77.108",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-02T01:01:19+00:00",
     "dormant": false,
     "dormant_since": ""
   }
