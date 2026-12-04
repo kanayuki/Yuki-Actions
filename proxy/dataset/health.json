@@ -244992,13 +244992,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 694.2,
+    "latency_ms": 692.8,
     "latency_history": [
-      694.9,
       852.2,
       677.4,
       718.5,
-      694.2
+      694.2,
+      692.8
     ],
     "first_seen": "2026-09-08T02:47:44+00:00",
     "dormant": false,
@@ -248377,13 +248377,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 476.4,
+    "latency_ms": 501.1,
     "latency_history": [
-      324.5,
       389.8,
       475.4,
       479.3,
-      476.4
+      476.4,
+      501.1
     ],
     "first_seen": "2026-09-11T13:12:05+00:00",
     "dormant": false,
@@ -253019,13 +253019,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 715.5,
+    "latency_ms": 535.6,
     "latency_history": [
-      782.9,
       673.6,
       616.9,
       532.9,
-      715.5
+      715.5,
+      535.6
     ],
     "first_seen": "2026-09-16T16:02:46+00:00",
     "dormant": false,
@@ -256095,13 +256095,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 548.3,
+    "latency_ms": 471.1,
     "latency_history": [
-      737.6,
       568.5,
       475.6,
       470.4,
-      548.3
+      548.3,
+      471.1
     ],
     "first_seen": "2026-09-20T20:13:33+00:00",
     "dormant": false,
@@ -258219,13 +258219,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 457.2,
+    "latency_ms": 446.7,
     "latency_history": [
-      687.8,
       558.9,
       513.9,
       440.7,
-      457.2
+      457.2,
+      446.7
     ],
     "first_seen": "2026-09-22T03:01:28+00:00",
     "dormant": false,
@@ -266223,13 +266223,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 462.0,
+    "latency_ms": 461.3,
     "latency_history": [
-      738.2,
       542.1,
       461.3,
       508.9,
-      462.0
+      462.0,
+      461.3
     ],
     "first_seen": "2026-09-30T00:02:46+00:00",
     "dormant": false,
@@ -294324,13 +294324,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 2362.8,
+    "latency_ms": 2397.2,
     "latency_history": [
-      1032.0,
       7178.6,
       1687.3,
       4422.2,
-      2362.8
+      2362.8,
+      2397.2
     ],
     "first_seen": "2026-11-25T03:55:53+00:00",
     "dormant": false,
@@ -294719,13 +294719,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-30T12:52:58+00:00",
     "last_ok": "2026-11-30T12:52:58+00:00",
-    "latency_ms": 485.8,
+    "latency_ms": 453.0,
     "latency_history": [
-      275.0,
       392.6,
       517.0,
       473.5,
-      485.8
+      485.8,
+      453.0
     ],
     "first_seen": "2026-11-26T20:51:45+00:00",
     "dormant": false,
@@ -296240,6 +296240,23 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-04T14:14:56+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "cff8c868deb70b05d476089f06db441fdc30d8ef826711dea593d3b5236b4b58": {
+    "link": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.149.18:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=4935e4t.de25.h1clayd.click&fp=chrome&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc&type=tcp&headerType=none#%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM",
+    "protocol": "vless",
+    "host": "196.196.149.18",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-04T22:18:18+00:00",
     "dormant": false,
     "dormant_since": ""
   }
