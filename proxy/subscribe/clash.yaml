@@ -91,7 +91,7 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: US_20261217_hysteria1_12
+- name: US_20261217_hysteria1_16
   type: hysteria
   server: 38.6.222.131
   port: 11008
@@ -103,7 +103,7 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: US_20261217_hysteria1_13
+- name: US_20261217_hysteria1_17
   type: hysteria
   server: 38.6.222.132
   port: 11008
@@ -115,7 +115,7 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: US_20261217_hysteria1_10
+- name: US_20261217_hysteria1_11
   type: hysteria
   server: 204.202.24.21
   port: 35678
@@ -127,7 +127,7 @@ proxies:
   alpn:
   - h3
   protocol: udp
-- name: US_20261217_hysteria1_11
+- name: US_20261217_hysteria1_12
   type: hysteria
   server: 204.202.24.22
   port: 35678
@@ -140,7 +140,7 @@ proxies:
   - h3
   protocol: udp
 - type: hysteria
-  server: 137.175.82.41
+  server: 38.174.184.194
   port: 20022
   auth-str: dongtaiwang.com
   protocol: udp
@@ -150,7 +150,31 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  name: US_20261217_hysteria1
+  name: US_20261217_hysteria1_13
+- type: hysteria
+  server: 38.174.184.195
+  port: 25674
+  auth-str: dongtaiwang.com
+  protocol: udp
+  up: 20
+  down: 20
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: US_20261217_hysteria1_15
+- type: hysteria
+  server: 38.174.184.194
+  port: 35678
+  auth-str: dongtaiwang.com
+  protocol: udp
+  up: 20
+  down: 20
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: US_20261217_hysteria1_14
 - type: hysteria
   server: 137.175.82.41
   port: 25674
@@ -163,18 +187,6 @@ proxies:
   alpn:
   - h3
   name: US_20261217_hysteria1_3
-- type: hysteria
-  server: 137.175.82.41
-  port: 35678
-  auth-str: dongtaiwang.com
-  protocol: udp
-  up: 20
-  down: 20
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: US_20261217_hysteria1_4
 - name: FR_20261217_hysteria2_8
   type: hysteria2
   server: 2001:bc8:32d7:17b::4
@@ -230,7 +242,7 @@ proxies:
   - h3
   name: US_20261217_hysteria1_5
 - type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.42
   port: 25671
   auth-str: dongtaiwang.com
   protocol: udp
@@ -240,7 +252,19 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  name: US_20261217_hysteria1_2
+  name: US_20261217_hysteria1_7
+- type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  auth-str: dongtaiwang.com
+  protocol: udp
+  up: 11
+  down: 55
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: US_20261217_hysteria1
 - type: mieru
   server: 198.200.57.141
   username: alvin9999.com
@@ -304,8 +328,20 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  name: US_20261217_hysteria1_8
-- name: US_20261217_hysteria1_9
+  name: US_20261217_hysteria1_9
+- type: hysteria
+  server: 137.175.82.41
+  port: 25671
+  auth-str: dongtaiwang.com
+  protocol: udp
+  up: 11
+  down: 55
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: US_20261217_hysteria1_2
+- name: US_20261217_hysteria1_10
   type: hysteria
   server: 204.202.24.20
   port: 35678
@@ -328,7 +364,19 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  name: US_20261217_hysteria1_7
+  name: US_20261217_hysteria1_8
+- type: hysteria
+  server: 137.175.82.41
+  port: 35678
+  auth-str: dongtaiwang.com
+  protocol: udp
+  up: 20
+  down: 20
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: US_20261217_hysteria1_4
 - name: FR_20261217_hysteria2_4
   type: hysteria2
   server: 2001:bc8:32d7:17b::15
@@ -395,13 +443,14 @@ proxy-groups:
   - FR_20261217_vless
   - FR_20261217_hysteria1_2
   - FR_20261217_hysteria2_6
+  - US_20261217_hysteria1_16
+  - US_20261217_hysteria1_17
+  - US_20261217_hysteria1_11
   - US_20261217_hysteria1_12
   - US_20261217_hysteria1_13
-  - US_20261217_hysteria1_10
-  - US_20261217_hysteria1_11
-  - US_20261217_hysteria1
+  - US_20261217_hysteria1_15
+  - US_20261217_hysteria1_14
   - US_20261217_hysteria1_3
-  - US_20261217_hysteria1_4
   - FR_20261217_hysteria2_8
   - FR_20261217_hysteria2_9
   - FR_20261217_hysteria2_10
@@ -409,15 +458,18 @@ proxy-groups:
   - FR_20261217_hysteria2_7
   - FR_20261217_hysteria2_12
   - US_20261217_hysteria1_5
-  - US_20261217_hysteria1_2
+  - US_20261217_hysteria1_7
+  - US_20261217_hysteria1
   - US_20261217_mieru
   - US_20261217_shadowquic_2
   - US_20261217_shadowquic
   - US_20261217_hysteria1_6
   - FR_20261217_hysteria2_5
-  - US_20261217_hysteria1_8
   - US_20261217_hysteria1_9
-  - US_20261217_hysteria1_7
+  - US_20261217_hysteria1_2
+  - US_20261217_hysteria1_10
+  - US_20261217_hysteria1_8
+  - US_20261217_hysteria1_4
   - FR_20261217_hysteria2_4
   - FR_20261217_hysteria2
   - FR_20261217_hysteria2_3
@@ -437,13 +489,14 @@ proxy-groups:
   - FR_20261217_vless
   - FR_20261217_hysteria1_2
   - FR_20261217_hysteria2_6
+  - US_20261217_hysteria1_16
+  - US_20261217_hysteria1_17
+  - US_20261217_hysteria1_11
   - US_20261217_hysteria1_12
   - US_20261217_hysteria1_13
-  - US_20261217_hysteria1_10
-  - US_20261217_hysteria1_11
-  - US_20261217_hysteria1
+  - US_20261217_hysteria1_15
+  - US_20261217_hysteria1_14
   - US_20261217_hysteria1_3
-  - US_20261217_hysteria1_4
   - FR_20261217_hysteria2_8
   - FR_20261217_hysteria2_9
   - FR_20261217_hysteria2_10
@@ -451,15 +504,18 @@ proxy-groups:
   - FR_20261217_hysteria2_7
   - FR_20261217_hysteria2_12
   - US_20261217_hysteria1_5
-  - US_20261217_hysteria1_2
+  - US_20261217_hysteria1_7
+  - US_20261217_hysteria1
   - US_20261217_mieru
   - US_20261217_shadowquic_2
   - US_20261217_shadowquic
   - US_20261217_hysteria1_6
   - FR_20261217_hysteria2_5
-  - US_20261217_hysteria1_8
   - US_20261217_hysteria1_9
-  - US_20261217_hysteria1_7
+  - US_20261217_hysteria1_2
+  - US_20261217_hysteria1_10
+  - US_20261217_hysteria1_8
+  - US_20261217_hysteria1_4
   - FR_20261217_hysteria2_4
   - FR_20261217_hysteria2
   - FR_20261217_hysteria2_3
