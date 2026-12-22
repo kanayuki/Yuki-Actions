@@ -245026,13 +245026,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 574.7,
+    "latency_ms": 521.8,
     "latency_history": [
-      708.5,
       568.7,
       642.5,
       447.2,
-      574.7
+      574.7,
+      521.8
     ],
     "first_seen": "2026-09-08T02:47:44+00:00",
     "dormant": false,
@@ -253055,13 +253055,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 541.1,
+    "latency_ms": 564.4,
     "latency_history": [
-      706.9,
       552.3,
       730.9,
       518.4,
-      541.1
+      541.1,
+      564.4
     ],
     "first_seen": "2026-09-16T16:02:46+00:00",
     "dormant": false,
@@ -258255,13 +258255,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 529.4,
+    "latency_ms": 465.7,
     "latency_history": [
-      648.7,
       537.3,
       640.2,
       524.8,
-      529.4
+      529.4,
+      465.7
     ],
     "first_seen": "2026-09-22T03:01:28+00:00",
     "dormant": false,
@@ -266262,13 +266262,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 649.0,
+    "latency_ms": 487.4,
     "latency_history": [
-      743.8,
       641.5,
       678.7,
       450.7,
-      649.0
+      649.0,
+      487.4
     ],
     "first_seen": "2026-09-30T00:02:46+00:00",
     "dormant": false,
@@ -280427,13 +280427,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 3555.6,
+    "latency_ms": 1346.8,
     "latency_history": [
-      3175.2,
       3951.1,
       1079.1,
       1208.0,
-      3555.6
+      3555.6,
+      1346.8
     ],
     "first_seen": "2026-10-18T07:43:35+00:00",
     "dormant": false,
@@ -294816,13 +294816,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 521.5,
+    "latency_ms": 466.9,
     "latency_history": [
-      266.9,
       502.8,
       276.9,
       474.1,
-      521.5
+      521.5,
+      466.9
     ],
     "first_seen": "2026-11-26T20:51:45+00:00",
     "dormant": false,
@@ -303642,6 +303642,23 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-22T13:24:03+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "716a97b9bddc46a5776c282b927ac4c60d2b938f4dcfef2fc26c963ef26fb320": {
+    "link": "vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.103:443?security=reality&type=tcp&sni=anytype.io&fp=chrome&flow=xtls-rprx-vision&sid=eb3f70d5c2adb308&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&encryption=none#DE%20-%20zhuhai.uk%2002",
+    "protocol": "vless",
+    "host": "170.62.194.103",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-22T20:39:55+00:00",
     "dormant": false,
     "dormant_since": ""
   }
