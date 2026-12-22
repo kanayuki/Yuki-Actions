@@ -442,3 +442,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.61:52014?&security=realit
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.52:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.189:19999#%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.63:19999#%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM
+trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls&sni=186.241.106.5#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?type=tcp&security=reality&sni=da1c91t.es2.hopnode.icu&flow=xtls-rprx-vision&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&fp=firefox#NG%20-%20zhuhai.uk
+vless://73b158d1-ee95-4970-ab37-aa2609612e9f@45.63.127.213:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA&sid=b68f7194&fp=chrome#JP%20-%20zhuhai.uk

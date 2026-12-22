@@ -245026,13 +245026,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 447.2,
+    "latency_ms": 574.7,
     "latency_history": [
-      498.1,
       708.5,
       568.7,
       642.5,
-      447.2
+      447.2,
+      574.7
     ],
     "first_seen": "2026-09-08T02:47:44+00:00",
     "dormant": false,
@@ -253055,13 +253055,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 518.4,
+    "latency_ms": 541.1,
     "latency_history": [
-      536.6,
       706.9,
       552.3,
       730.9,
-      518.4
+      518.4,
+      541.1
     ],
     "first_seen": "2026-09-16T16:02:46+00:00",
     "dormant": false,
@@ -258255,13 +258255,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 524.8,
+    "latency_ms": 529.4,
     "latency_history": [
-      522.7,
       648.7,
       537.3,
       640.2,
-      524.8
+      524.8,
+      529.4
     ],
     "first_seen": "2026-09-22T03:01:28+00:00",
     "dormant": false,
@@ -266262,13 +266262,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 450.7,
+    "latency_ms": 649.0,
     "latency_history": [
-      827.9,
       743.8,
       641.5,
       678.7,
-      450.7
+      450.7,
+      649.0
     ],
     "first_seen": "2026-09-30T00:02:46+00:00",
     "dormant": false,
@@ -294816,13 +294816,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-14T00:28:36+00:00",
     "last_ok": "2026-12-14T00:28:36+00:00",
-    "latency_ms": 474.1,
+    "latency_ms": 521.5,
     "latency_history": [
-      497.3,
       266.9,
       502.8,
       276.9,
-      474.1
+      474.1,
+      521.5
     ],
     "first_seen": "2026-11-26T20:51:45+00:00",
     "dormant": false,
@@ -303591,6 +303591,57 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-22T05:19:32+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "faf8b7d3d927be79ec8e9d30269f98edf4f1b9823ba481409faed2455462e890": {
+    "link": "trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls&sni=186.241.106.5#%E5%B7%B4%E8%A5%BF+V2CROSS.COM",
+    "protocol": "trojan",
+    "host": "186.241.106.5",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-22T13:24:03+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "c00c6214f6b377bfc6a9ca7dc1fb6e3cfdcf17bc7681de6d2825ef7739d7109d": {
+    "link": "vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?type=tcp&security=reality&sni=da1c91t.es2.hopnode.icu&flow=xtls-rprx-vision&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&fp=firefox#NG%20-%20zhuhai.uk",
+    "protocol": "vless",
+    "host": "199.19.77.70",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-22T13:24:03+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "36895c6746727f61e0f6189835fc0f4953a165f390636e93cef813f83788f7c6": {
+    "link": "vless://73b158d1-ee95-4970-ab37-aa2609612e9f@45.63.127.213:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA&sid=b68f7194&fp=chrome#JP%20-%20zhuhai.uk",
+    "protocol": "vless",
+    "host": "45.63.127.213",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-22T13:24:03+00:00",
     "dormant": false,
     "dormant_since": ""
   }
