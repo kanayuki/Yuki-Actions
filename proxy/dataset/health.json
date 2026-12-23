@@ -248440,13 +248440,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 359.0,
+    "latency_ms": 404.9,
     "latency_history": [
-      361.5,
       406.9,
       541.8,
       0.6,
-      359.0
+      359.0,
+      404.9
     ],
     "first_seen": "2026-09-11T13:12:05+00:00",
     "dormant": false,
@@ -258283,13 +258283,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 603.7,
+    "latency_ms": 555.3,
     "latency_history": [
-      529.4,
       465.7,
       0.1,
       657.7,
-      603.7
+      603.7,
+      555.3
     ],
     "first_seen": "2026-09-22T03:01:28+00:00",
     "dormant": false,
@@ -266290,13 +266290,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 574.4,
+    "latency_ms": 592.6,
     "latency_history": [
-      649.0,
       487.4,
       0.2,
       716.6,
-      574.4
+      574.4,
+      592.6
     ],
     "first_seen": "2026-09-30T00:02:46+00:00",
     "dormant": false,
@@ -280455,13 +280455,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 1917.2,
+    "latency_ms": 1826.6,
     "latency_history": [
-      3555.6,
       1346.8,
       0.2,
       537.5,
-      1917.2
+      1917.2,
+      1826.6
     ],
     "first_seen": "2026-10-18T07:43:35+00:00",
     "dormant": false,
@@ -294885,13 +294885,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 328.5,
+    "latency_ms": 394.9,
     "latency_history": [
-      521.5,
       466.9,
       0.2,
       281.6,
-      328.5
+      328.5,
+      394.9
     ],
     "first_seen": "2026-11-26T20:51:45+00:00",
     "dormant": false,
@@ -303986,11 +303986,12 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 165.0,
+    "latency_ms": 249.2,
     "latency_history": [
       0.2,
       172.2,
-      165.0
+      165.0,
+      249.2
     ],
     "first_seen": "2026-12-21T14:04:08+00:00",
     "dormant": false,
@@ -304482,11 +304483,12 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T00:59:45+00:00",
     "last_ok": "2026-12-23T00:59:45+00:00",
-    "latency_ms": 360.1,
+    "latency_ms": 401.4,
     "latency_history": [
       0.2,
       309.1,
-      360.1
+      360.1,
+      401.4
     ],
     "first_seen": "2026-12-23T00:58:54+00:00",
     "dormant": false,
@@ -304544,6 +304546,23 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-23T09:30:10+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "d8c56c2834daca3f9b00391ad2c042019c1e1a4887555149a96c90b3c58c8036": {
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.116.32.9:19999?udp=1#%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A+V2CROSS.COM",
+    "protocol": "ss",
+    "host": "176.116.32.9",
+    "port": 19999,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-23T18:36:20+00:00",
     "dormant": false,
     "dormant_since": ""
   }
