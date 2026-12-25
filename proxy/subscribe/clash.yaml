@@ -91,30 +91,6 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: US_20261225_hysteria1_10
-  type: hysteria
-  server: 38.6.222.131
-  port: 11008
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: US_20261225_hysteria1_11
-  type: hysteria
-  server: 38.6.222.132
-  port: 11008
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
 - name: US_20261225_hysteria1_5
   type: hysteria
   server: 204.202.24.21
@@ -139,6 +115,30 @@ proxies:
   alpn:
   - h3
   protocol: udp
+- name: US_20261225_hysteria1_10
+  type: hysteria
+  server: 38.6.222.131
+  port: 11008
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: US_20261225_hysteria1_11
+  type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
 - type: hysteria
   server: 38.174.184.194
   port: 20022
@@ -309,10 +309,10 @@ proxy-groups:
   - FR_20261225_vless
   - FR_20261225_hysteria1
   - FR_20261225_hysteria2
-  - US_20261225_hysteria1_10
-  - US_20261225_hysteria1_11
   - US_20261225_hysteria1_5
   - US_20261225_hysteria1_6
+  - US_20261225_hysteria1_10
+  - US_20261225_hysteria1_11
   - US_20261225_hysteria1_7
   - US_20261225_hysteria1_9
   - US_20261225_hysteria1_8
@@ -343,10 +343,10 @@ proxy-groups:
   - FR_20261225_vless
   - FR_20261225_hysteria1
   - FR_20261225_hysteria2
-  - US_20261225_hysteria1_10
-  - US_20261225_hysteria1_11
   - US_20261225_hysteria1_5
   - US_20261225_hysteria1_6
+  - US_20261225_hysteria1_10
+  - US_20261225_hysteria1_11
   - US_20261225_hysteria1_7
   - US_20261225_hysteria1_9
   - US_20261225_hysteria1_8
